@@ -2,7 +2,7 @@
 
 Predicts which telecom customers are about to cancel, explains **why** for each customer, and ranks the customer base so a retention team knows who to call first.
 
-**Live demo:** _add your Streamlit Cloud link here after deploying (see below)_
+**Live demo:** [Open the app](https://customer-churn-prediction-lfweikdkcikxvmitmad45y.streamlit.app) (score one customer, upload a CSV, or view the model report)
 
 ![SHAP churn drivers](reports/shap_importance.png)
 
