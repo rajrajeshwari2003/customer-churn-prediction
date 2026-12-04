@@ -1,0 +1,5 @@
+model,cv_roc_auc,best_params,test_roc_auc
+XGBoost,0.8475,"{""clf__learning_rate"": 0.03, ""clf__max_depth"": 3, ""clf__n_estimators"": 200, ""clf__subsample"": 0.8}",0.8444
+Gradient Boosting (HistGB),0.8466,"{""clf__learning_rate"": 0.05, ""clf__max_depth"": 3, ""clf__max_iter"": 200}",0.8435
+Logistic Regression,0.8457,"{""clf__C"": 0.03}",0.8433
+Random Forest,0.8436,"{""clf__max_depth"": 10, ""clf__min_samples_leaf"": 20, ""clf__n_estimators"": 300}",0.8392
